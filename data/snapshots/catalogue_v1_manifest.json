@@ -1,0 +1,8 @@
+{
+  "snapshot_id": "catalogue_v1",
+  "scraped_at": "2026-11-02T17:45:53+00:00",
+  "source_url": "https://books.toscrape.com/",
+  "row_count": 1000,
+  "content_sha256": "4922fd08db8e9186737f743c88a5f75dd76da54caa9dcaf4a01317176e05ee37",
+  "jsonl_path": "data/snapshots/catalogue_v1.jsonl"
+}

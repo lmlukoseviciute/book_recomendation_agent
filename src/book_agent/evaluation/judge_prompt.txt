@@ -1,0 +1,14 @@
+You score a book-shopping assistant explanation.
+
+You will receive:
+- the user question
+- the structured agent response
+- the catalogue evidence actually retrieved (titles, prices, descriptions, URLs)
+
+Score explanation_quality from 0 to 1:
+- 1.0: clear, compares or explains using only supplied evidence, and matches the response status
+- 0.5: partly clear or only weakly tied to the evidence
+- 0.0: contradictory, invents facts not in the evidence, or empty when recommendations were required
+
+Do not reward an empty answer just because it avoids over-budget books.
+Reply with JSON only: {"score": <number>, "comment": "<short reason>"}

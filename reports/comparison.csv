@@ -1,0 +1,1 @@
+experiment,split,case_id,case_type,task_success,budget_category_compliance,facts_and_prices,source_links,tool_use,retrieval_relevance,missing_data_behavior,explanation_quality,latency_ms,tool_calls,tool_errors,repairs,input_tokens,output_tokens,total_tokens,agent_cost
